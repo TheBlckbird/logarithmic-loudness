@@ -7,7 +7,7 @@
         "ios": "2.2091"
     },
     "id": "theblckbird.logarithmic-loudness",
-    "name": "logarithmic-loudness",
+    "name": "Logarithmic Loudness",
     "version": "v1.0.0",
     "developer": "TheBlckbird",
     "description": "Fixes volume sliders to feel more natural",

@@ -21,6 +21,6 @@ class $modify(FixedAudioEngine, FMODAudioEngine) {
 			return 0;
 		}
 
-		return clampf(pow(volume, 2.5), 0.004, 1);
+		return clampf(pow(volume, 2), 0.004, 1);
 	}
 };
