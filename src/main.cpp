@@ -5,12 +5,14 @@ using namespace geode::prelude;
 
 #include <Geode/modify/FMODAudioEngine.hpp>
 class $modify(FixedAudioEngine, FMODAudioEngine) {
-	void setBackgroundMusicVolume(float volume) {
-		FMODAudioEngine::setBackgroundMusicVolume(calculateFixedVolume(volume));
-	}
+	virtual void update(float dt) {
+		float backgroundMusicVolume = this->m_musicVolume;
+		this->m_backgroundMusicChannel->setVolume(calculateFixedVolume(backgroundMusicVolume));
 
-	void setEffectsVolume(float volume) {
-		FMODAudioEngine::setEffectsVolume(calculateFixedVolume(volume));
+		float sfxVolume = this->m_sfxVolume;
+		float fixedSfxVolume = calculateFixedVolume(sfxVolume);
+		this->m_globalChannel->setVolume(fixedSfxVolume);
+		this->m_reverbChannel->setVolume(fixedSfxVolume);
 	}
 
 	float calculateFixedVolume(float volume) {
