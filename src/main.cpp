@@ -1,6 +1,4 @@
 #include <Geode/Geode.hpp>
-#include <Geode/binding_arm/FLAlertLayer.hpp>
-#include <Geode/binding_arm/FMODAudioEngine.hpp>
 #include <cmath>
 
 using namespace geode::prelude;
